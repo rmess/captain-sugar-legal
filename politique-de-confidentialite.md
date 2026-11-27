@@ -94,7 +94,12 @@ Nous ne vendons ni ne louons vos données. Elles ne sont transmises qu'aux prest
 - **Résumés santé sans injection correspondante** : effacés après la même durée.
 - **Connexion** : un jeton de connexion expire après 14 jours sans utilisation.
 - **Journaux techniques** : supprimés automatiquement par notre hébergeur au plus tard 90 jours après leur écriture.
-- **Sur votre téléphone** : les données gardées pour fonctionner hors ligne sont chiffrées et exclues des sauvegardes iCloud et Android ; elles sont effacées à la déconnexion ou à la désinstallation de l'application. [À COMPLÉTER : confirmer le comportement à la déconnexion.]
+- **Sur votre téléphone** : les données gardées pour fonctionner hors ligne sont chiffrées et exclues des sauvegardes iCloud et Android.
+  - **À la déconnexion**, l'application efface de votre téléphone toutes les données de votre compte : réglages, injections, glycémies, repas, historique, favoris, envois encore en attente (ceux qui n'ont pas pu partir sont perdus, l'application vous les signale avant), données d'une ancienne version de l'application, photos de repas, images en cache et rappels programmés. Il ne reste que quelques préférences de l'application, sans donnée de santé (par exemple, le fait d'avoir lu l'écran d'information ou les nouveautés).
+  - **Les photos de repas** sont supprimées du téléphone dès la fin de leur analyse, ou, si vous les avez ajoutées à un repas, quand ce repas est vidé ou enregistré, et dans tous les cas à la déconnexion.
+  - **Si votre session expire** sans que vous vous soyez déconnecté, vos données restent chiffrées sur le téléphone pendant 30 jours pour vous permettre de reprendre, puis sont effacées au lancement suivant de l'application. Elles sont effacées immédiatement si un autre compte se connecte sur le téléphone.
+  - **À la suppression de votre compte**, le téléphone est effacé comme à la déconnexion.
+  - **À la désinstallation**, le système efface les données de l'application.
 
 ## 6. Comment vos données sont protégées
 
