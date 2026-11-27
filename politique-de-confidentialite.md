@@ -1,0 +1,128 @@
+---
+title: Politique de confidentialité — Captain Sugar
+---
+
+# Politique de confidentialité de Captain Sugar
+
+*Dernière mise à jour : 27 novembre 2026*
+
+Captain Sugar est une application mobile d'aide au suivi de l'insuline pour les personnes diabétiques. Elle calcule une proposition de dose à partir de ce que vous mangez et de vos glycémies. Cette page explique quelles données l'application utilise, pourquoi, avec qui elles sont partagées, combien de temps elles sont gardées et comment exercer vos droits.
+
+> **Version de test.** Captain Sugar est actuellement en phase de test, distribuée à un nombre restreint de testeurs (TestFlight sur iPhone, test fermé sur Android). Elle n'est pas commercialisée et n'est pas un dispositif médical certifié. Les doses proposées ne remplacent jamais l'avis de votre médecin.
+
+## 1. Qui est responsable de vos données
+
+Le responsable du traitement est :
+
+- **Rida MESSAOUDENE**, entrepreneur individuel (micro-entreprise)
+- SIREN : 823 057 377
+- Adresse : 16 rue Martin, 34200 Sète, France
+- Contact pour toute question sur vos données : **tech@saidokuesuto.fr**
+
+## 2. Les données que nous utilisons
+
+### 2.1 Votre compte
+- Adresse e-mail, nom affiché, mot de passe (jamais stocké en clair : seule une empreinte chiffrée est conservée), date de vérification de l'adresse e-mail.
+- Jetons de connexion, pour rester connecté sur votre téléphone.
+
+### 2.2 Vos réglages
+Ratio insuline/glucides, sensibilité à l'insuline (ISF), glycémie cible, unité de glycémie, déduction des fibres, activation du rappel de glycémie à 1 h.
+
+### 2.3 Vos données de santé
+- **Injections** : dose, date et heure, glycémie avant le repas, glucides nets du repas, activité déclarée (normal, sport léger, sport intense, maladie ou stress).
+- **Glycémies après le repas**, saisies à 1 h et à 2 h.
+- **Sensibilité à l'insuline apprise** (ISF adaptatif), calculée à partir de vos injections et de vos glycémies.
+
+### 2.4 Vos repas
+Aliments, portions, valeurs nutritionnelles, noms de plats que vous saisissez, historique des repas et favoris.
+
+### 2.5 Les photos de repas
+Quand vous utilisez l'analyse par photo, la photo est envoyée à notre serveur, puis au service d'intelligence artificielle Google Gemini pour reconnaître le plat et estimer ses valeurs nutritionnelles.
+- Avant l'envoi à Google, les **métadonnées de la photo sont retirées** (position GPS, date, modèle du téléphone).
+- **Nous ne conservons pas la photo.** Nous conservons seulement le résultat de l'analyse (nom du plat, portion estimée, valeurs nutritionnelles) et les corrections que vous y apportez.
+
+### 2.6 Apple Santé et Health Connect (fonction facultative)
+Si vous l'activez depuis votre profil, Captain Sugar lit certaines données de l'app Santé de votre téléphone (Apple Santé sur iPhone, Health Connect sur Android) pour vous **suggérer** un état avant un repas (activité récente, nuit courte, stress, maladie). Vous choisissez toujours vous-même votre état : la suggestion n'est jamais appliquée automatiquement.
+
+- **Données lues** : séances de sport, énergie active, pas, sommeil, fréquence cardiaque et fréquence cardiaque au repos, variabilité cardiaque, fréquence respiratoire, température, et sur iPhone l'état d'esprit que vous avez noté dans Santé. Seulement sur les 6 dernières heures, la nuit précédente et les 14 derniers jours.
+- **Sur votre téléphone** : ces données sont lues et résumées sur le téléphone, au moment où vous saisissez un repas. Les mesures détaillées ne quittent jamais votre téléphone et ne sont pas conservées par l'application.
+- **Envoyé à notre serveur** : pour chaque repas ayant mené à une injection, un **résumé** (par exemple : minutes de sport sur les 6 dernières heures, durée de sommeil, écart de fréquence cardiaque au repos par rapport à votre moyenne, type d'appareil d'origine comme « Apple Watch »). Ce résumé sert à vérifier, dans le temps, si ces informations aident vraiment à anticiper votre glycémie.
+- **Ce que nous ne faisons jamais** : écrire dans l'app Santé, lire ces données en arrière-plan, les utiliser pour de la publicité ou du marketing, les vendre, les partager avec un tiers pour une autre raison que le fonctionnement de l'application, ou les stocker dans iCloud.
+- **Arrêter** : vous pouvez désactiver cette fonction à tout moment depuis votre profil, et retirer l'autorisation dans les réglages de votre téléphone. Vous pouvez aussi demander la suppression des résumés déjà envoyés, depuis l'application.
+
+### 2.7 Les rappels
+Les rappels de glycémie après une injection sont des notifications programmées **sur votre téléphone**. Aucun service de notification externe n'est utilisé.
+
+### 2.8 Les données techniques
+Notre serveur garde des journaux techniques pour détecter et corriger les pannes : méthode et adresse de la requête (sans paramètres), code de réponse, identifiant de requête, type d'erreur. Ces journaux ne contiennent ni vos valeurs de santé, ni votre adresse IP, ni le contenu de vos repas.
+
+Avant le 27 novembre 2026, certaines erreurs du serveur ont pu y inscrire des valeurs (dose, glycémie, nom d'aliment) ou une adresse IP. Ces anciens journaux sont supprimés automatiquement par notre hébergeur au plus tard 90 jours après leur écriture ; ils ne peuvent pas être supprimés plus tôt.
+
+**Aucun outil de mesure d'audience, de publicité ou de pistage** n'est intégré à l'application.
+
+## 3. Pourquoi nous utilisons ces données
+
+| Finalité | Données | Base légale |
+|---|---|---|
+| Créer et gérer votre compte, vous connecter, réinitialiser votre mot de passe | Compte | Exécution du service que vous avez demandé |
+| Calculer une proposition de dose, apprendre votre sensibilité à l'insuline, vous rappeler de mesurer votre glycémie | Réglages, données de santé, repas | Votre **consentement explicite** au traitement de vos données de santé (article 9.2.a du RGPD), recueilli à la création du compte et dans l'écran d'information de la version de test |
+| Analyser une photo de repas | Photo (non conservée), résultat de l'analyse | Votre consentement explicite, à chaque analyse que vous lancez |
+| Suggérer un état avant un repas et en mesurer l'utilité | Données Apple Santé ou Health Connect, résumés par repas | Votre consentement explicite, recueilli à l'activation de la fonction, et retirable à tout moment |
+| Assurer la sécurité et le bon fonctionnement du service | Données techniques | Notre intérêt légitime à fournir un service fiable et sûr |
+
+Vos données servent uniquement au fonctionnement de votre propre compte. Elles ne sont pas utilisées pour entraîner ou améliorer un modèle de calcul destiné à d'autres utilisateurs. Si cela devait changer, cette page serait mise à jour et votre consentement séparé vous serait demandé avant toute utilisation ; sans ce consentement, vos données ne seraient pas utilisées.
+
+## 4. Qui reçoit vos données
+
+Nous ne vendons ni ne louons vos données. Elles ne sont transmises qu'aux prestataires techniques nécessaires au service, qui agissent pour notre compte :
+
+| Prestataire | Rôle | Données concernées | Localisation |
+|---|---|---|---|
+| Railway | Hébergement du serveur, de la base de données et des journaux techniques | Toutes les données stockées sur le serveur | Serveur et base de données : Amsterdam (Pays-Bas, Union européenne) ; journaux techniques : États-Unis |
+| Google (Gemini API) | Analyse des photos de repas, en tant que sous-traitant | La photo, sans métadonnées | Pays où Google dispose d'installations. Google n'utilise pas les photos envoyées ni les réponses pour améliorer ses produits ; il les conserve pour une durée limitée afin de détecter les abus |
+| Resend | Envoi des e-mails (vérification de l'adresse, réinitialisation du mot de passe) | Votre adresse e-mail | États-Unis |
+| Apple, Google | Distribution de l'application de test (TestFlight, Google Play) ; Apple Santé et Health Connect restent sur votre téléphone | Selon leurs propres politiques | — |
+| Open Food Facts | Base de données ouverte des produits alimentaires, interrogée directement depuis votre téléphone quand vous scannez un produit | Le code-barres ; comme tout site web, Open Food Facts reçoit aussi l'adresse IP de votre connexion | France |
+
+**Transferts hors de l'Union européenne.** Vos données sont hébergées dans l'Union européenne. Certaines sont toutefois traitées aux États-Unis : les journaux techniques (Railway), votre adresse e-mail pour l'envoi des messages (Resend) et les photos analysées (Google). Ces transferts sont encadrés par les clauses contractuelles types de la Commission européenne, prévues dans le contrat de traitement de chaque prestataire, et, pour les entreprises certifiées comme Resend, par le cadre de protection des données UE–États-Unis.
+
+## 5. Combien de temps nous gardons vos données
+
+- **Compte et données associées** : tant que votre compte existe.
+- **Suppression du compte** : depuis l'application, elle efface immédiatement et définitivement votre compte et toutes les données qui y sont liées sur notre serveur (réglages, injections, glycémies, repas, favoris, analyses de photos, résumés santé).
+- **Injection annulée** : effacée définitivement 30 jours après son annulation.
+- **Résumés santé sans injection correspondante** : effacés après la même durée.
+- **Connexion** : un jeton de connexion expire après 14 jours sans utilisation.
+- **Journaux techniques** : supprimés automatiquement par notre hébergeur au plus tard 90 jours après leur écriture.
+- **Sur votre téléphone** : les données gardées pour fonctionner hors ligne sont chiffrées et exclues des sauvegardes iCloud et Android ; elles sont effacées à la déconnexion ou à la désinstallation de l'application. [À COMPLÉTER : confirmer le comportement à la déconnexion.]
+
+## 6. Comment vos données sont protégées
+
+- Échanges entre l'application et le serveur chiffrés (HTTPS).
+- Données conservées sur le téléphone chiffrées (AES-256), avec une clé stockée dans le trousseau sécurisé du téléphone.
+- Mots de passe jamais stockés en clair.
+- Métadonnées retirées des photos avant leur analyse.
+- Journaux techniques sans valeurs de santé ni adresse IP.
+
+## 7. Vos droits
+
+Vous disposez des droits suivants sur vos données :
+
+- **Accès** : obtenir une copie de vos données.
+- **Rectification** : corriger des données inexactes (la plupart se modifient directement dans l'application).
+- **Effacement** : supprimer votre compte depuis l'application, ce qui efface toutes vos données sur notre serveur.
+- **Portabilité** : recevoir vos données dans un format lisible par une machine.
+- **Retrait du consentement** : à tout moment, sans remettre en cause ce qui a été fait avant. Pour Apple Santé ou Health Connect, désactivez la fonction depuis votre profil.
+- **Opposition et limitation** du traitement, dans les cas prévus par la loi.
+
+Pour exercer ces droits, écrivez à **tech@saidokuesuto.fr**. Nous répondons dans un délai d'un mois.
+
+Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la **CNIL** (www.cnil.fr).
+
+## 8. Âge minimum
+
+Captain Sugar est réservée aux personnes **majeures (18 ans et plus)**. Elle ne doit pas être utilisée par un mineur, ni pour le compte d'un mineur.
+
+## 9. Modifications de cette politique
+
+Nous pouvons mettre à jour cette politique, notamment à l'arrivée de nouvelles fonctions. La date de dernière mise à jour figure en haut de la page. En cas de changement important, vous en serez informé dans l'application avant qu'il ne s'applique.
