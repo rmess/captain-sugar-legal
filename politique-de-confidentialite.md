@@ -42,12 +42,15 @@ Quand vous utilisez l'analyse par photo, la photo est envoyée à notre serveur,
 - **Nous ne conservons pas la photo.** Nous conservons seulement le résultat de l'analyse (nom du plat, portion estimée, valeurs nutritionnelles) et les corrections que vous y apportez.
 
 ### 2.6 Apple Santé et Health Connect (fonction facultative)
-Si vous l'activez depuis votre profil, Captain Sugar lit certaines données de l'app Santé de votre téléphone (Apple Santé sur iPhone, Health Connect sur Android) pour vous **suggérer** un état avant un repas (activité récente, nuit courte, stress, maladie). Vous choisissez toujours vous-même votre état : la suggestion n'est jamais appliquée automatiquement.
+Si vous l'activez depuis votre profil, Captain Sugar lit certaines données de l'app Santé de votre téléphone (Apple Santé sur iPhone, Health Connect sur Android) pour vous **suggérer** un état avant un repas (activité récente, nuit courte, stress, maladie).
+
+- **La suggestion** peut indiquer l'état qui semble correspondre à vos données (par exemple « Sport léger » ou « Maladie / Stress »). Elle peut être fausse. Elle ne coche rien : la dose proposée ne change que si vous choisissez vous-même un état. Aucun calcul de dose ne lit vos données Santé.
 
 - **Données lues** : séances de sport, énergie active, pas, sommeil, fréquence cardiaque au repos, variabilité cardiaque, fréquence respiratoire, température pendant le sommeil, et sur iPhone l'état d'esprit que vous avez noté dans Santé. Seulement sur les 6 dernières heures, la nuit précédente et les 15 derniers jours au plus.
 - **Sur votre téléphone** : ces données sont lues et résumées sur le téléphone, au moment où vous saisissez un repas. Les mesures détaillées ne quittent jamais votre téléphone et ne sont pas conservées par l'application.
-- **Envoyé à notre serveur** : pour chaque repas ayant mené à une injection, un **résumé** (par exemple : minutes de sport sur les 6 dernières heures, durée de sommeil, écart de fréquence cardiaque au repos par rapport à votre moyenne, type d'appareil d'origine comme « Apple Watch »). Ce résumé sert à vérifier, dans le temps, si ces informations aident vraiment à anticiper votre glycémie.
+- **Envoyé à notre serveur** : pour chaque repas ayant mené à une injection, un **résumé** (par exemple : minutes de sport sur les 6 dernières heures, durée de sommeil, écart de fréquence cardiaque au repos par rapport à votre moyenne, type d'appareil d'origine comme « Apple Watch »), ainsi que la version des règles de suggestion utilisées. Ce résumé sert à vérifier, dans le temps, si ces informations et les suggestions qui en découlent aident vraiment à anticiper votre glycémie.
 - **Ce que nous ne faisons jamais** : écrire dans l'app Santé, lire ces données en arrière-plan, les utiliser pour de la publicité ou du marketing, les vendre, les partager avec un tiers pour une autre raison que le fonctionnement de l'application, ou les stocker dans iCloud.
+- **Évolution de la fonction** : si son fonctionnement change, l'application vous demande d'accepter à nouveau avant de lire vos données. Tant que vous n'avez pas accepté, plus rien n'est lu ; les résumés déjà préparés avant le changement, qui attendent encore une connexion, sont envoyés.
 - **Arrêter** : vous pouvez désactiver cette fonction à tout moment depuis votre profil, et retirer l'autorisation dans les réglages de votre téléphone. Vous pouvez aussi demander la suppression des résumés déjà envoyés, depuis l'application.
 
 ### 2.7 Les rappels
