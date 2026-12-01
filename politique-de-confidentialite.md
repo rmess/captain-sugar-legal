@@ -4,7 +4,7 @@ title: Politique de confidentialité — Captain Sugar
 
 # Politique de confidentialité de Captain Sugar
 
-*Dernière mise à jour : 27 novembre 2026*
+*Dernière mise à jour : 1er décembre 2026*
 
 Captain Sugar est une application mobile d'aide au suivi de l'insuline pour les personnes diabétiques. Elle calcule une proposition de dose à partir de ce que vous mangez et de vos glycémies. Cette page explique quelles données l'application utilise, pourquoi, avec qui elles sont partagées, combien de temps elles sont gardées et comment exercer vos droits.
 
@@ -44,7 +44,7 @@ Quand vous utilisez l'analyse par photo, la photo est envoyée à notre serveur,
 ### 2.6 Apple Santé et Health Connect (fonction facultative)
 Si vous l'activez depuis votre profil, Captain Sugar lit certaines données de l'app Santé de votre téléphone (Apple Santé sur iPhone, Health Connect sur Android) pour vous **suggérer** un état avant un repas (activité récente, nuit courte, stress, maladie). Vous choisissez toujours vous-même votre état : la suggestion n'est jamais appliquée automatiquement.
 
-- **Données lues** : séances de sport, énergie active, pas, sommeil, fréquence cardiaque et fréquence cardiaque au repos, variabilité cardiaque, fréquence respiratoire, température, et sur iPhone l'état d'esprit que vous avez noté dans Santé. Seulement sur les 6 dernières heures, la nuit précédente et les 14 derniers jours.
+- **Données lues** : séances de sport, énergie active, pas, sommeil, fréquence cardiaque au repos, variabilité cardiaque, fréquence respiratoire, température pendant le sommeil, et sur iPhone l'état d'esprit que vous avez noté dans Santé. Seulement sur les 6 dernières heures, la nuit précédente et les 15 derniers jours au plus.
 - **Sur votre téléphone** : ces données sont lues et résumées sur le téléphone, au moment où vous saisissez un repas. Les mesures détaillées ne quittent jamais votre téléphone et ne sont pas conservées par l'application.
 - **Envoyé à notre serveur** : pour chaque repas ayant mené à une injection, un **résumé** (par exemple : minutes de sport sur les 6 dernières heures, durée de sommeil, écart de fréquence cardiaque au repos par rapport à votre moyenne, type d'appareil d'origine comme « Apple Watch »). Ce résumé sert à vérifier, dans le temps, si ces informations aident vraiment à anticiper votre glycémie.
 - **Ce que nous ne faisons jamais** : écrire dans l'app Santé, lire ces données en arrière-plan, les utiliser pour de la publicité ou du marketing, les vendre, les partager avec un tiers pour une autre raison que le fonctionnement de l'application, ou les stocker dans iCloud.
